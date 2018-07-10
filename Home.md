@@ -1,6 +1,6 @@
 ## 组件
 
-* ActionSheet：下方弹出式选择框。
+* [[ActionSheet|ActionSheet]]：下方弹出式选择框。
 * ActivityIndicator：圆形动画加载框。
 * ArrowImage：右箭头图标。
 * ClickableNaviTitle：可点击的导航标题。
