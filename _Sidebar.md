@@ -1,6 +1,6 @@
 ## 组件
 
-* ActionSheet
+* [[ActionSheet|ActionSheet]]
 * ActivityIndicator
 * ArrowImage
 * ClickableNaviTitle
