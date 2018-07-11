@@ -31,6 +31,9 @@ ActionSheet.showActionSheetWithOptions(
 
 ### 运行截图
 
-![iOS截图](image/ActionSheet-iOS.png)
-
-![Android截图](image/ActionSheet-Android.jpeg)
+<p float="left">
+<img src="image/ActionSheet-iOS.png" width="49%" />
+</p>
+<p float="left">
+<img src="image/ActionSheet-Android.jpeg" width="49%" />
+</p>
