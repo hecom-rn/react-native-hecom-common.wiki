@@ -31,12 +31,6 @@ ActionSheet.showActionSheetWithOptions(
 
 ### 运行截图
 
-<p float="left">
-<style>
-    img {
-        vertical-align: top;
-    }
-</style>
-<img src="image/ActionSheet-iOS.png" width="49%" />
-<img src="image/ActionSheet-Android.jpeg" width="49%" />
-</p>
+[iOS截图](image/ActionSheet-iOS.png)
+
+[Android截图](image/ActionSheet-Android.jpeg)
