@@ -33,5 +33,5 @@ ActionSheet.showActionSheetWithOptions(
 
 <p float="left">
 <img src="image/ActionSheet-iOS.png" width="49%">
-<img src="image/ActionSheet-Android.jpeg" width="49%">
+<img src="image/ActionSheet-Android.jpeg" width="49%" style='vertical-align:top'>
 </p>
