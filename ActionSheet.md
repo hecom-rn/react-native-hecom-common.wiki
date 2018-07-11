@@ -25,7 +25,12 @@ ActionSheet.showActionSheetWithOptions(
         destructiveButtonIndex: 0,
         maskClosable: true,
     },
-    func
+    (index) => {
+        if (index === actions.length - 1) {
+            return;
+        }
+        // ...
+    }
 );
 ```
 
