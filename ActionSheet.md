@@ -31,6 +31,6 @@ ActionSheet.showActionSheetWithOptions(
 
 ### 运行截图
 
-[iOS截图](image/ActionSheet-iOS.png)
+![iOS截图](image/ActionSheet-iOS.png)
 
-[Android截图](image/ActionSheet-Android.jpeg)
+![Android截图](image/ActionSheet-Android.jpeg)
