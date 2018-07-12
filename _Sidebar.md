@@ -9,7 +9,6 @@
 * KeyboardAwareScrollView
 * KeyboardAwareListView
 * KeyboardAwareFlatList
-* PhotoBrowserPage
 * SearchBar
 * SeperatorLine
 * SeperatorSpace
