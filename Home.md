@@ -9,7 +9,6 @@
 * KeyboardAwareScrollView：键盘事件自动滚动的ScrollView。
 * KeyboardAwareListView：键盘事件自动滚动的ListView。
 * KeyboardAwareFlatList：键盘事件自动滚动的FlatList。
-* PhotoBrowserPage：图片批量预览功能页面。
 * SearchBar：通用搜索栏。
 * SeperatorLine：分隔线。
 * SeperatorSpace：包括水平和垂直的分隔区域。
