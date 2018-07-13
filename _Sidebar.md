@@ -2,7 +2,7 @@
 
 * [[ActionSheet|ActionSheet]]
 * ActivityIndicator
-* ArrowImage
+* [[ArrowImage|ArrowImage]]
 * ClickableNaviTitle
 * DropDownFilter
 * FakeSearchBar
