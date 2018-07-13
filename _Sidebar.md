@@ -10,7 +10,7 @@
 * KeyboardAwareListView
 * KeyboardAwareFlatList
 * SearchBar
-* SeperatorLine
+* [[SeperatorLine|SeperatorLine]]
 * SeperatorSpace
 * TextInput
 * TitleDropDownFilter
