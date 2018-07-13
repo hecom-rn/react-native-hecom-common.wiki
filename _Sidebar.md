@@ -12,7 +12,7 @@
 * SearchBar
 * [[SeperatorLine|SeperatorLine]]
 * SeperatorSpace
-* TextInput
+* [[TextInput|TextInput]]
 * TitleDropDownFilter
 
 ## 工具
