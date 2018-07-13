@@ -12,7 +12,7 @@
 * SearchBar：通用搜索栏。
 * [[SeperatorLine|SeperatorLine]]：分隔线。
 * SeperatorSpace：包括水平和垂直的分隔区域。
-* TextInput：文本输入框。
+* [[TextInput|TextInput]]：文本输入框。
 * TitleDropDownFilter：标题点击后的下拉框。
 
 ## 工具
