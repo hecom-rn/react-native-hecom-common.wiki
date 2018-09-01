@@ -19,7 +19,6 @@
 
 * AliyunUtil
 * AsyncStorage
-* Listener
 * LocationUtil
 * md5
 * ObjectUtil
