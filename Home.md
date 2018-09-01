@@ -19,7 +19,6 @@
 
 * AliyunUtil：阿里云相关工具。
 * AsyncStorage：异步持久化存储。
-* Listener：事件的发送和监听工具。
 * LocationUtil：定位相关工具。
 * md5：MD5加密算法。
 * ObjectUtil：JS对象相关工具。
