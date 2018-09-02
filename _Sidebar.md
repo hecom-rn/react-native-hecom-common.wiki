@@ -18,7 +18,6 @@
 ## 工具
 
 * AliyunUtil
-* AsyncStorage
 * LocationUtil
 * md5
 * ObjectUtil
